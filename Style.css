@@ -1,0 +1,140 @@
+* {
+    margin: 0px;
+}
+body{
+    font-family: "Red Hat Text", sans-serif;
+    background-color: hsl(13, 31%, 94%);
+}
+
+.project{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.product{
+    margin-top: 5%;
+    margin-left: 10%;
+}
+
+img{
+    width: 250px;
+    height: 230px;
+    border-radius: 15px;
+}
+
+h1{
+    padding-bottom: 25px;
+}
+
+button i img{
+    width: 21px;
+    height: 20px;
+}
+.pro_section, .pro_name, .pro_price{
+    padding-left: 15px;
+    padding-bottom: 4px;
+}
+
+.pro_section{
+    color: hsl(12, 20%, 44%);
+    font-size: 14px;
+    margin-top: -15px;
+}
+
+.pro_name{
+    color: hsl(14, 65%, 9%);
+    font-size: 16px;
+}
+
+.pro_price{
+    color: hsl(14, 86%, 42%);
+}
+
+.dessert1, .dessert2, .dessert3{
+    padding-bottom: 10px;
+    transition: 400ms;
+}
+
+.dessert1:hover, .dessert2:hover, .dessert3:hover{
+    background-color: pink;
+    border-radius: 15px;
+}
+
+button{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 160px;
+    height: 50px;
+    background-color: hsl(20, 50%, 98%);
+    border-radius: 50px;
+    border: hsl(12, 20%, 44%) solid 1px;
+    font-size: 14px;
+    font-weight: 600;
+    position: relative;
+    left: calc(50% - (160px / 2));
+    bottom: 9%;
+    transition: 400ms;
+}
+
+button:hover{
+    cursor: pointer;
+    color: transparent;
+    text-shadow: none;
+}
+
+.first, .second, .third{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2em;
+}
+
+.cart{
+    display: flex;
+    background-color: hsl(20, 50%, 98%);
+    margin-top: 5%;
+    margin-left: 3%;
+    max-height: 300px;
+    width: 400px;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 15px;
+}
+
+.cart_element{
+    margin: 0px 0px 30px -185px;
+    color: hsl(14, 86%, 42%);
+}
+
+.cart img{
+    width: 128px;
+    height: 128px;
+}
+
+@media (max-width: 592px){
+    .project{
+        justify-content: center;
+    }
+
+    .first, .second, .third{
+        justify-content: center;
+    }
+    
+    .product{
+        margin-left: 0px;
+    }
+
+    h1{
+        margin-left: 10%;
+    }
+
+    .cart{
+        margin: 0px
+    }
+
+    img{
+        width: 350PX;
+        height: 250Px;
+    }
+}
